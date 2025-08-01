@@ -1,0 +1,75 @@
+.cron-evaluator {
+  text-align: left;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  background-color: #fafafa;
+}
+
+.cron-evaluator label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+.cron-evaluator input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-size: 16px;
+  font-family: 'Courier New', monospace;
+  box-sizing: border-box;
+}
+
+.cron-evaluator input:focus {
+  outline: none;
+  border-color: #007acc;
+  box-shadow: 0 0 5px rgba(0, 122, 204, 0.3);
+}
+
+.parsed-fields {
+  margin-top: 20px;
+}
+
+.parsed-fields h4 {
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.cron-field {
+  margin-bottom: 10px;
+  padding: 12px;
+  background-color: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+}
+
+.cron-field strong {
+  color: #555;
+  min-width: 120px;
+  display: inline-block;
+}
+
+.cron-field span {
+  color: #28a745;
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-left: 8px;
+  padding: 2px 6px;
+  background-color: #d4edda;
+  border-radius: 3px;
+}
+
+.d-flex {
+  display: grid;
+  grid-auto-flow: column;
+  align-items: center;
+  grid-template-columns: 70% 30%;
+}
